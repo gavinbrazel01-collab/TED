@@ -2,792 +2,71 @@
   "lookback_days": 5,
   "new_notices": [
     {
-      "buyer": "['Zarząd Transportu Miejskiego w Warszawie, działający na podstawie udzielonych pełnomocnictw w imieniu i na rzecz Miasta Stołecznego Warszawa']",
-      "country": "POL",
-      "cpv": [
-        "90600000",
-        "50000000",
-        "79341200",
-        "45213311",
-        "30192170",
-        "45223100",
-        "50340000",
-        "45311000",
-        "45111300",
-        "43322000"
-      ],
-      "deadline": null,
-      "id": "903334-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Poland – Cleaning and sanitation services in urban or rural areas, and related services – Powierzenie utrzymania wiat przystankowych oraz wyposażenia dodatkowego na terenie m.st. Warszawy wraz z wyposażeniem i utrzymaniem elektronicznych nośników informacji pasażerskiej - prawo koncesji, z podziałem na 2 części.",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903334-2026"
-    },
-    {
-      "buyer": "['GMINA MIASTO SZCZECIN Biuro ds. Zamówień Publicznych Urzędu Miasta Szczecin']",
-      "country": "POL",
-      "cpv": [
-        "72230000",
-        "72260000",
-        "72262000",
-        "72210000",
-        "72230000",
-        "50114000",
-        "72262000",
-        "72210000"
-      ],
-      "deadline": null,
-      "id": "903354-2026",
-      "matched_keywords": [
-        "custom software",
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Poland – Custom software development services – Świadczenie usług rozwoju wdrożonego u Zamawiającego Zintegrowanego Systemu Informatycznego wspomagającego zarządzanie finansami Miasta (ZSI-FK) w Gminie Miasto Szczecin",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903354-2026"
-    },
-    {
-      "buyer": "['Instituto Superior Técnico']",
-      "country": "PRT",
-      "cpv": [
-        "72212442"
-      ],
-      "deadline": null,
-      "id": "903387-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-modif",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Portugal – Financial systems software development services – Aquisição de serviços de desenvolvimento para desmaterialização dos processos do Instituto Superior Técnico",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903387-2026"
-    },
-    {
-      "buyer": "['Statutární město Hradec Králové']",
-      "country": "CZE",
-      "cpv": [
-        "31000000",
-        "45246400",
-        "48952000",
-        "72000000",
-        "32300000",
-        "35120000",
-        "31000000",
-        "45246400",
-        "48952000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903390-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Czechia – Electrical machinery, apparatus, equipment and consumables; lighting – Varovný informační (VIS) a Lokální výstražný systém (LVS) města Hradec Králové",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903390-2026"
-    },
-    {
-      "buyer": "['MINISTRSTVO ZA NOTRANJE ZADEVE IN JAVNO UPRAVO']",
-      "country": "SVN",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": "2027-01-04+01:00",
-      "id": "903419-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Slovenia – IT services: consulting, software development, Internet and support – Vzdrževanje in nadgradnje informacijske rešitve za elektronsko samonaročanje strank na storitve državnih organov",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903419-2026"
-    },
-    {
-      "buyer": "['EDF SA']",
-      "country": "FRA",
-      "cpv": [
-        "72000000",
-        "72224000",
-        "72254000",
-        "72253000",
-        "72228000",
-        "72253000",
-        "72315200",
-        "72211000",
-        "64200000",
-        "72315200"
-      ],
-      "deadline": null,
-      "id": "903429-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "France – IT services: consulting, software development, Internet and support – Marché MOE pour la Direction Technique et le pôle EXSYCC d’Enedis",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903429-2026"
-    },
-    {
-      "buyer": "['GIE Expertise et Support']",
-      "country": "FRA",
-      "cpv": [
-        "72212610",
-        "72267100",
-        "72212610",
-        "72267100"
-      ],
-      "deadline": null,
-      "id": "903436-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "France – Database software development services – Marché composite relatif à la mise à disposition d'une solution de Gestion de Maintenance Assistée par Ordinateur (GMAO)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903436-2026"
-    },
-    {
-      "buyer": "['Dirección General de Telecomunicaciones y Digitalización']",
-      "country": "ESP",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903507-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "veat",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – Encargo a iTracasa de asistencia técnica para diseño e implantación de plataforma y servicios de IA 2027",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903507-2026"
-    },
-    {
-      "buyer": "[\"Office Wallon de la formation professionnelle et de l'emploi\"]",
-      "country": "BEL",
-      "cpv": [
-        "72000000",
-        "72000000",
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903550-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Belgium – IT services: consulting, software development, Internet and support – Marché de services : consultance spécialisée dans la gestion de projets/programmes informatiques et architecture d’entreprise",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903550-2026"
-    },
-    {
-      "buyer": "['NACIONALNI INŠTITUT ZA JAVNO ZDRAVJE']",
-      "country": "SVN",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903559-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-modif",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Slovenia – IT services: consulting, software development, Internet and support – Redno pogarancijsko vzdrževanje računalniške strojne in sistemske opreme naročnika",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903559-2026"
-    },
-    {
-      "buyer": "[\"Ajuntament d'Esplugues de Llobregat\"]",
-      "country": "ESP",
-      "cpv": [
-        "72212311",
-        "72212311"
-      ],
-      "deadline": null,
-      "id": "903664-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – Document management software development services – Servei per a la implantació i manteniment d’una solució/plataforma de software de gestió d’expedients en modalitat SAAS",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903664-2026"
-    },
-    {
-      "buyer": "['AUTORITATEA PENTRU DIGITALIZAREA ROMANIEI']",
+      "buyer": "['AUTORITATEA NATIONALA PENTRU PROTECTIA DREPTURILOR PERSOANELOR CU DIZABILITATI']",
       "country": "ROU",
       "cpv": [
-        "72253200",
-        "72253200",
-        "72230000"
+        "72262000",
+        "72262000",
+        "30213100",
+        "30213200",
+        "30216110",
+        "30231300",
+        "30232110",
+        "30233000",
+        "32232000",
+        "33196200"
       ],
       "deadline": null,
-      "id": "903709-2026",
-      "matched_keywords": [],
+      "id": "904867-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – Software development services – Servicii de proiectare, dezvoltare, implementare, testare și punere în funcțiune a unei platforme online pentru gestionarea grupului țintă, depunerea, evaluarea și monitorizarea planurilor de afaceri, în cadrul proiectului „START pentru persoanele cu dizabilități în antreprenoriat”, cod SMIS 356640",
+      "url": "https://ted.europa.eu/en/notice/-/detail/904867-2026"
+    },
+    {
+      "buyer": "['Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya']",
+      "country": "ESP",
+      "cpv": [
+        "72212900",
+        "72212900"
+      ],
+      "deadline": null,
+      "id": "904884-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
       "matched_via": [
         "keyword"
       ],
       "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Romania – Systems support services – Servicii de mentenanță preventivă, corectivă, evolutivă și monitorizare SoC pentru sistemul informatic ROeID, dezvoltat în cadrul proiectului „Platformă Software Centralizată pentru Identificare Digitală” („PSCID”)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903709-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Miscellaneous software development services and computer systems – Servicio de migración de visores GIS de la Dirección General de Prevención, Extinción de Incendios y Salvamento (DGPEIS), Categoría B y Subcategoría B1, contrato específico del SDA para la adhesión de proveedores para la contratación de los servicios de definición, gestión, construcción, mantenimiento y operación, y el sopo",
+      "url": "https://ted.europa.eu/en/notice/-/detail/904884-2026"
     },
     {
-      "buyer": "['ИНФОРМАЦИОННО ОБСЛУЖВАНЕ АД']",
-      "country": "BGR",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903715-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Bulgaria – IT services: consulting, software development, Internet and support – „Поддръжка и осигуряване на непрекъсната работа на Новата платформа на електронните услуги/портал в НАП, включително актуализация във връзка със законодателни и административни промени за нуждите на Национална агенция за приходите”",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903715-2026"
-    },
-    {
-      "buyer": "['Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji']",
-      "country": "POL",
-      "cpv": [
-        "72267000",
-        "72262000",
-        "72267000",
-        "72262000"
-      ],
-      "deadline": null,
-      "id": "903795-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Poland – Software maintenance and repair services – Świadczenie usług gwarancyjnych dla platformy e-Usług w PIM MSWiA na okres 36 miesięcy",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903795-2026"
-    },
-    {
-      "buyer": "['Entidade de Serviços Partilhados da Administração Pública, IP']",
-      "country": "PRT",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903830-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Portugal – IT services: consulting, software development, Internet and support – Licenciamento de software DGEG",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903830-2026"
-    },
-    {
-      "buyer": "['Sector 1 (Sectorul 1 al municipiului Bucuresti)']",
-      "country": "ROU",
-      "cpv": [
-        "45212300",
-        "45212300",
-        "32321200",
-        "32322000",
-        "39154000",
-        "45212313",
-        "45212320",
-        "45300000",
-        "45453000",
-        "48000000"
-      ],
-      "deadline": null,
-      "id": "903831-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Romania – Construction work for art and cultural buildings – Achiziție integrată de documentații de detaliere și asistență tehnică de specialitate, lucrări, dotări și active necorporale pentru realizarea obiectivului de investiții „Modernizarea și reabilitarea imobilului «Teatrul Excelsior», reconfigurarea spațiilor interioare pentru activități culturale și Muzeu de Artă și Știință și amenajări ex",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903831-2026"
-    },
-    {
-      "buyer": "['Ministry of Foreign Affairs and Foreign Trade of the Republic of North Macedonia']",
-      "country": "MKD",
-      "cpv": [
-        "72262000",
-        "72262000"
-      ],
-      "deadline": null,
-      "id": "903858-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "North Macedonia – Software development services – Procurement of services for upgrading the national visa information system",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903858-2026"
-    },
-    {
-      "buyer": "['Comune di Pinerolo']",
-      "country": "ITA",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903898-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Italy – IT services: consulting, software development, Internet and support – GARA EUROPEA A PROCEDURA APERTA PER LA STIPULAZIONE DI UN ACCORDO QUADRO TRIENNALE PER IL SERVIZIO DI DIGITALIZZAZIONE DELLE PRATICHE EDILIZIE",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903898-2026"
-    },
-    {
-      "buyer": "['Bank of Finland']",
-      "country": "FIN",
-      "cpv": [
-        "48000000",
-        "72000000",
-        "48000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903913-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Finland – Software package and information systems – Time series data analytics service",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903913-2026"
-    },
-    {
-      "buyer": "[\"Service de l'informatique et des télécommunications (SITel)\"]",
+      "buyer": "['Stadt Biel, Abteilung Informatik und Logistik']",
       "country": "CHE",
       "cpv": [
         "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903947-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Switzerland – IT services: consulting, software development, Internet and support – Maintien en condition opérationnelle de la plateforme Azure DevOps Server, accompagnement CI/CD et expertise architecturale",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903947-2026"
-    },
-    {
-      "buyer": "['EWP Recycling Pfand Österreich gGmbH']",
-      "country": "AUT",
-      "cpv": [
-        "72000000",
-        "72260000",
-        "48000000",
-        "72267000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "903980-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Austria – IT services: consulting, software development, Internet and support – EWP - Beschaffung von IT-Dienstleistungen im Bereich Datawarehouse und BI-Reporting",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903980-2026"
-    },
-    {
-      "buyer": "['Δήμος Τανάγρας']",
-      "country": "GRC",
-      "cpv": [
-        "48000000",
-        "31710000",
-        "32440000",
-        "72210000",
-        "72212211",
-        "72250000",
-        "72311100",
-        "48000000",
-        "31710000",
-        "72210000"
-      ],
-      "deadline": null,
-      "id": "903997-2026",
-      "matched_keywords": [],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Greece – Software package and information systems – Ψηφιακός Μετασχηματισμός Δήμου Τανάγρας",
-      "url": "https://ted.europa.eu/en/notice/-/detail/903997-2026"
-    },
-    {
-      "buyer": "['HALMED']",
-      "country": "HRV",
-      "cpv": [
-        "72212224",
-        "72212224"
-      ],
-      "deadline": null,
-      "id": "904038-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Croatia – Web page editing software development services – Izrada nove web stranice HALMED-a",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904038-2026"
-    },
-    {
-      "buyer": "['CREOS Luxembourg S.A.']",
-      "country": "LUX",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "904060-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "pmc",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Luxembourg – IT services: consulting, software development, Internet and support – ENC_2026_030_RFI Intelligent Automation",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904060-2026"
-    },
-    {
-      "buyer": "['Conseil Départemental de la Mayenne']",
-      "country": "FRA",
-      "cpv": [
-        "72262000",
-        "72267100",
-        "72262000",
-        "72267100"
-      ],
-      "deadline": null,
-      "id": "904070-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "France – Software development services – Refonte du système d'information Routes et Rivière (SIR) de la Direction des Infrastructures de Mobilité : Gestion des données de la route, gestion des données de la rivière, saisie sur le terrain, programmation des travaux - Mise en oeuvre, maintenance, assistance et prestations associées",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904070-2026"
-    },
-    {
-      "buyer": "['Dirección Económico-Financiera de ENAIRE']",
-      "country": "ESP",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "904086-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-modif",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – Fase 3 de un sistema para la prestación de servicios y la supervisión operativa de la red de enaire (sysred h24) - eywa",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904086-2026"
-    },
-    {
-      "buyer": "['Dirección General de Telecomunicaciones y Digitalización']",
-      "country": "ESP",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "904107-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "veat",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – Evolución y mantenimiento Sistemas de Administración Electrónica y Extr@ durante 2027",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904107-2026"
-    },
-    {
-      "buyer": "['ARBEIDS OG VELFERDSETATEN']",
-      "country": "NOR",
-      "cpv": [
-        "72000000",
-        "30210000",
-        "48000000",
-        "72110000",
-        "72000000",
-        "30210000",
-        "48000000",
-        "72110000"
-      ],
-      "deadline": null,
-      "id": "904140-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "pin-only",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Norway – IT services: consulting, software development, Internet and support – Framework agreements - central infrastructure for nav",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904140-2026"
-    },
-    {
-      "buyer": "['Vlaamse Milieumaatschappij']",
-      "country": "BEL",
-      "cpv": [
-        "72212460",
-        "72212460"
-      ],
-      "deadline": null,
-      "id": "904156-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Belgium – Analytical, scientific, mathematical or forecasting software development services – Raamovereenkomst met meerdere deelnemers voor opdrachten voor de verdere ontwikkeling van de NEMO grondwatermodule",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904156-2026"
-    },
-    {
-      "buyer": "['Gemeente Gorinchem']",
-      "country": "NLD",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": "2027-01-15+01:00",
-      "id": "904163-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Netherlands – IT services: consulting, software development, Internet and support – 2026-012 SaaS-integratieplatform",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904163-2026"
-    },
-    {
-      "buyer": "['ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ']",
-      "country": "GRC",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "904178-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Έξοδα Συντήρησης Λογισμικών",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904178-2026"
-    },
-    {
-      "buyer": "['MD-IT GmbH']",
-      "country": "DEU",
-      "cpv": [
         "72000000",
         "48000000"
       ],
-      "deadline": "2027-01-11+01:00",
-      "id": "904304-2026",
+      "deadline": null,
+      "id": "905018-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -800,87 +79,34 @@
         "keyword"
       ],
       "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung zum Einsatz von KI zur Unterstützung der Krankenhausabrechnungsprüfung sowie zu Compliance, KI-Governance und Managementsystemen - Fachlos 3 Rückversetzung",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904304-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Switzerland – IT services: consulting, software development, Internet and support – Digitale Schulverwaltung und Kommunikation der Stadt Biel",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905018-2026"
     },
     {
-      "buyer": "['ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ']",
-      "country": "GRC",
+      "buyer": "['Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya']",
+      "country": "ESP",
       "cpv": [
-        "72262000",
-        "73000000",
-        "79500000",
-        "79416200",
-        "79952000",
-        "72262000",
-        "73000000",
-        "79416200",
-        "79500000",
-        "79952000"
+        "72000000",
+        "72000000"
       ],
       "deadline": null,
-      "id": "904340-2026",
+      "id": "905044-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
         "développement de logiciels",
         "software development",
+        "softwareontwikkeling",
         "szoftverfejlesztés"
       ],
       "matched_via": [
         "keyword"
       ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Greece – Software development services – Ενίσχυση κοινωνικής ανάπτυξης και ενσωμάτωσης ευάλωτων ομάδων με έμφαση στην τρίτη ηλικία στην Περιφέρεια Κεντρικής Μακεδονίας",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904340-2026"
-    },
-    {
-      "buyer": "['Iekšlietu digitālais centrs']",
-      "country": "LVA",
-      "cpv": [
-        "72262000",
-        "72267000",
-        "72262000",
-        "72267000"
-      ],
-      "deadline": null,
-      "id": "904370-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Latvia – Software development services – Programmatūras izstrādes pakalpojumi Iekšlietu digitālā centra vajadzībām",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904370-2026"
-    },
-    {
-      "buyer": "['E-riigi Akadeemia Sihtasutus']",
-      "country": "EST",
-      "cpv": [
-        "72200000",
-        "72200000"
-      ],
-      "deadline": null,
-      "id": "904380-2026",
-      "matched_keywords": [
-        "software development"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Estonia – Software programming and consultancy services – Software Development for the Modernisation of the Register of Administrative Services (the Guide to Public Services)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904380-2026"
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – Servicio de operación del Centro de Control del CTTI, contrato específico del SDA para la adhesión de proveedores para la contratación de los servicios de definición, gestión, construcción, mantenimiento y operación, y el apoyo a las soluciones TIC (Exp. CTTI-2025-96), correspondiente a la categoria E (soporte a los proc",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905044-2026"
     },
     {
       "buyer": "[\"Rijkswaterstaat Programma's, Projecten en Onderhoud\"]",
@@ -896,7 +122,7 @@
         "72222300"
       ],
       "deadline": null,
-      "id": "904381-2026",
+      "id": "905048-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -909,20 +135,67 @@
         "keyword"
       ],
       "notice_type": "can-modif",
-      "publication_date": "2026-12-28+01:00",
+      "publication_date": "2026-12-29+01:00",
       "title": "Netherlands – IT services: consulting, software development, Internet and support – 31196123 Upgrade IA/IT-systemen voor de Bediening & Bewaking van en vervangen camera’s op diverse objecten areaal Zee en Delta",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904381-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/905048-2026"
     },
     {
-      "buyer": "['Bruxelles Environnement']",
-      "country": "BEL",
+      "buyer": "['sihtasutus Põhja-Eesti Regionaalhaigla']",
+      "country": "EST",
+      "cpv": [
+        "72212314",
+        "72212314"
+      ],
+      "deadline": null,
+      "id": "905073-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Estonia – Voice recognition software development services – Kõnetuvastuse arvutiprogrammi prototüüp radioloogidele",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905073-2026"
+    },
+    {
+      "buyer": "['Riigi Info- ja Kommunikatsioonitehnoloogia Keskus']",
+      "country": "EST",
+      "cpv": [
+        "72212211",
+        "72253000",
+        "72212211",
+        "72253000"
+      ],
+      "deadline": null,
+      "id": "905162-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Estonia – Platform interconnectivity software development services – Riigipilve lisateenus Kubernetes ON",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905162-2026"
+    },
+    {
+      "buyer": "['Deutsche Rentenversicherung Rheinland']",
+      "country": "DEU",
       "cpv": [
         "72000000",
-        "48000000",
         "72000000"
       ],
       "deadline": null,
-      "id": "904385-2026",
+      "id": "905163-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -935,23 +208,56 @@
         "keyword"
       ],
       "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Belgium – IT services: consulting, software development, Internet and support – PEB LOGICIEL UNIQUE - Développer le logiciel contenant la méthode unique PEB",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904385-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Vergabe von Dienstleistungen für Hosting, Betrieb und Content-Erstellung des Internetportals www.Ihre-Vorsorge.de",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905163-2026"
     },
     {
-      "buyer": "['Secretaría General Técnica de la Consejería de Obras Públicas, Vivienda y Movilidad del Gobierno de Canarias']",
-      "country": "ESP",
+      "buyer": "['Chalmers Tekniska Högskola Aktiebolag']",
+      "country": "SWE",
       "cpv": [
         "72000000",
-        "72200000",
-        "72600000",
+        "48000000",
+        "72267000",
         "72000000",
-        "72200000",
-        "72600000"
+        "48000000",
+        "72267000"
       ],
       "deadline": null,
-      "id": "904436-2026",
+      "id": "905189-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Sweden – IT services: consulting, software development, Internet and support – Chemical Management System",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905189-2026"
+    },
+    {
+      "buyer": "['Stichting Halt']",
+      "country": "NLD",
+      "cpv": [
+        "72000000",
+        "72400000",
+        "72500000",
+        "72600000",
+        "72700000",
+        "72000000",
+        "72400000",
+        "72500000",
+        "72600000",
+        "72700000"
+      ],
+      "deadline": "2027-02-04+01:00",
+      "id": "905228-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -964,19 +270,49 @@
         "keyword"
       ],
       "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – Realización del servicio de asistencia técnica para el desarrollo, mantenimiento, evolución, integración y actualización tecnológica de las aplicaciones de la Consejería de Obras Publicas, Vivienda y Movilidad.",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904436-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Netherlands – IT services: consulting, software development, Internet and support – ICT Managed Services Stichting Halt",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905228-2026"
     },
     {
-      "buyer": "['Agencia para la Modernización Tecnológica de Galicia']",
-      "country": "ESP",
+      "buyer": "['2M-IT Oy']",
+      "country": "FIN",
       "cpv": [
+        "48000000",
+        "48814000",
         "72000000",
+        "48000000",
+        "48814000",
         "72000000"
       ],
       "deadline": null,
-      "id": "904444-2026",
+      "id": "905231-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Finland – Software package and information systems – Digitaalinen EKG-järjestelmä",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905231-2026"
+    },
+    {
+      "buyer": "['Gmina Wieluń']",
+      "country": "POL",
+      "cpv": [
+        "72000000",
+        "38221000",
+        "72263000",
+        "72265000",
+        "72222200",
+        "48614000",
+        "71354000",
+        "48821000",
+        "30200000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905258-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -989,9 +325,77 @@
         "keyword"
       ],
       "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – AMT-2026-0101-Servicio de atención a las personas usuarias de los sistemas y medios TIC de la Xunta de Galicia y ámbitos dependientes (CAU periférico)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904444-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – IT services: consulting, software development, Internet and support – \"Realizacja projektu pn. Rozwój cyfrowych baz danych, w tym danych o terenach poprzemysłowych w Gminie Wieluń\"",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905258-2026"
+    },
+    {
+      "buyer": "['Valsts sabiedrība ar ierobežotu atbildību \"Autotransporta direkcija\"']",
+      "country": "LVA",
+      "cpv": [
+        "72230000",
+        "72230000"
+      ],
+      "deadline": null,
+      "id": "905301-2026",
+      "matched_keywords": [
+        "custom software",
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Latvia – Custom software development services – Vienotās sabiedriskā transporta biļešu tirdzniecības norēķinu sistēmas ieviešana",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905301-2026"
+    },
+    {
+      "buyer": "['Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos']",
+      "country": "LTU",
+      "cpv": [
+        "34711200",
+        "34711200"
+      ],
+      "deadline": null,
+      "id": "905375-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Lithuania – Non-piloted aircraft – Bepiločių orlaivių sistemų įsigijimas (AK)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905375-2026"
+    },
+    {
+      "buyer": "['Malta Information Technology Agency MITA']",
+      "country": "MLT",
+      "cpv": [
+        "72000000",
+        "72000000",
+        "72000000"
+      ],
+      "deadline": "2027-12-29+01:00",
+      "id": "905376-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Malta – IT services: consulting, software development, Internet and support – Provision of Technical Consultancy Services - DPS 079/22",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905376-2026"
     },
     {
       "buyer": "['Dirección General de Telecomunicaciones y Digitalización']",
@@ -1001,7 +405,7 @@
         "72000000"
       ],
       "deadline": null,
-      "id": "904455-2026",
+      "id": "905460-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -1014,199 +418,39 @@
         "keyword"
       ],
       "notice_type": "veat",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Spain – IT services: consulting, software development, Internet and support – Encargo de Mantenimiento y Soporte de Sistemas de Información GIS Departamentales",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904455-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – Encargo a iTracasa de asistencia técnica de arquitectura y gobernanza de datos 2027",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905460-2026"
     },
     {
-      "buyer": "['ONKOLOŠKI INŠTITUT LJUBLJANA']",
-      "country": "SVN",
+      "buyer": "['Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos']",
+      "country": "LTU",
       "cpv": [
-        "72000000",
-        "72000000"
+        "32420000",
+        "32420000"
       ],
       "deadline": null,
-      "id": "904469-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Slovenia – IT services: consulting, software development, Internet and support – Nadgradnja laboratorijskega informacijskega sistema za patologijo in citopatologijo z vzdrževanjem",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904469-2026"
-    },
-    {
-      "buyer": "['Landesbaudirektion Bayern']",
-      "country": "DEU",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": null,
-      "id": "904474-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Betrieb der Lichtsignalsteuerzentrale",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904474-2026"
-    },
-    {
-      "buyer": "['ELEKTRO LJUBLJANA, podjetje za distribucijo električne energije, d.d.']",
-      "country": "SVN",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": "2027-01-19+01:00",
-      "id": "904555-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Slovenia – IT services: consulting, software development, Internet and support – Licence, vzdrževanje in dodaten razvoj platforme za obvladovanje velepodatkov – POVP (razvojno in produkcijsko okolje)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904555-2026"
-    },
-    {
-      "buyer": "['HUS-yhtymä', 'Länsi-Uudenmaan hyvinvointialue']",
-      "country": "FIN, FIN",
-      "cpv": [
-        "72000000",
-        "72000000"
-      ],
-      "deadline": "2027-01-13Z",
-      "id": "904616-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Finland – IT services: consulting, software development, Internet and support – OSALLISTUMISPYYNTÖ: Operatiivisen tietoturvallisuuden valvonta- ja reagointipalvelu (CSOC)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904616-2026"
-    },
-    {
-      "buyer": "['Chambre des députés']",
-      "country": "LUX",
-      "cpv": [
-        "72000000",
-        "72910000",
-        "72212730",
-        "72000000",
-        "72910000",
-        "72212730"
-      ],
-      "deadline": null,
-      "id": "904696-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "pin-rtl",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Luxembourg – IT services: consulting, software development, Internet and support – Services SOC co-managé 24/7 (MSSP)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904696-2026"
-    },
-    {
-      "buyer": "['Stichting ROC Nijmegen e.o.']",
-      "country": "NLD",
-      "cpv": [
-        "72263000",
-        "48211000",
-        "72212211",
-        "72263000",
-        "48211000",
-        "72212211"
-      ],
-      "deadline": "2027-01-08+01:00",
-      "id": "904698-2026",
+      "id": "905526-2026",
       "matched_keywords": [],
       "matched_via": [
         "keyword"
       ],
       "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Netherlands – Software implementation services – Managed Integratieplatform (iPaaS)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904698-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Lithuania – Network equipment – Tinklo komutatorių pirkimas",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905526-2026"
     },
     {
-      "buyer": "['Botkyrka kommun']",
-      "country": "SWE",
+      "buyer": "['RTE Réseau de Transport d’Electricité']",
+      "country": "FRA",
       "cpv": [
         "72000000",
-        "72220000",
-        "72222200",
+        "72246000",
         "72000000",
-        "72220000",
-        "72222200"
+        "72246000"
       ],
       "deadline": null,
-      "id": "904700-2026",
-      "matched_keywords": [
-        "desarrollo de software",
-        "desenvolvimento de software",
-        "développement de logiciels",
-        "software development",
-        "softwareontwikkeling",
-        "szoftverfejlesztés"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Sweden – IT services: consulting, software development, Internet and support – Konsultstöd för förvaltning av Unit4 ERP",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904700-2026"
-    },
-    {
-      "buyer": "['DVT-Daten-Verarbeitung-Tirol GmbH im Namen und auf Rechnung Land Tirol, Eduard-Wallnöfer-Platz 3, A- 6020 Innsbruck']",
-      "country": "AUT",
-      "cpv": [
-        "72000000",
-        "72200000"
-      ],
-      "deadline": null,
-      "id": "904710-2026",
+      "id": "905527-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -1219,19 +463,584 @@
         "keyword"
       ],
       "notice_type": "can-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Austria – IT services: consulting, software development, Internet and support – SAP Dienstleistungen",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904710-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "France – IT services: consulting, software development, Internet and support – Centre de Service SAP 2",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905527-2026"
     },
     {
-      "buyer": "['Nacionalinė švietimo agentūra']",
+      "buyer": "['Pori Energia Oy, A2020-projekti']",
+      "country": "FIN",
+      "cpv": [
+        "48451000",
+        "48000000",
+        "72000000",
+        "48451000",
+        "48000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905542-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "veat",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Finland – Enterprise resource planning software package – IFS Cloud -toiminnanohjausjärjestelmän lisenssin uusiminen",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905542-2026"
+    },
+    {
+      "buyer": "['Comuna Bucium (Primaria Bucium Alba)']",
+      "country": "ROU",
+      "cpv": [
+        "72262000",
+        "72265000",
+        "72265000",
+        "48612000",
+        "72212211",
+        "30144400",
+        "30213300",
+        "30232000",
+        "38127000",
+        "38344000"
+      ],
+      "deadline": null,
+      "id": "905543-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – Software development services – Servicii de dezvoltare software la comandă în cadrul proiectului „Îmbunătățirea activității UAT Comuna Bucium, jud. Alba, prin digitalizare”, cod SMIS 336630, contract de finanțare nr. 789/17.06.2026",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905543-2026"
+    },
+    {
+      "buyer": "['Narodowe Centrum Badań i Rozwoju']",
+      "country": "POL",
+      "cpv": [
+        "79340000",
+        "72000000",
+        "72000000",
+        "72000000",
+        "72000000",
+        "72000000",
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905593-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Advertising and marketing services – Zakup usług informacyjno-promocyjnych o PR HE w środkach masowego przekazu i/lub mediach i/lub Internecie i/lub różnego rodzaju nośnikach reklamowych, w tym publikacja artykułów o PR HE",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905593-2026"
+    },
+    {
+      "buyer": "['ΕΠΙΤΕΛΙΚΗ ΔΟΜΗ ΕΣΠΑ ΥΠΟΥΡΓΕΙΟΥ ΠΑΙΔΕΙΑΣ, ΘΡΗΣΚΕΥΜΑΤΩΝ ΚΑΙ ΑΘΛΗΤΙΣΜΟΥ']",
+      "country": "GRC",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905598-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Υπηρεσίες Υποστήριξης Σχολικού Εξοπλισμού και Ψηφιακών Εργαλείων Εκπαίδευσης",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905598-2026"
+    },
+    {
+      "buyer": "['CSC - Tieteen tietotekniikan keskus Oy']",
+      "country": "FIN",
+      "cpv": [
+        "79000000",
+        "48000000",
+        "72000000",
+        "79631000",
+        "79000000",
+        "48000000",
+        "72000000",
+        "79631000"
+      ],
+      "deadline": null,
+      "id": "905599-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Finland – Business services: law, marketing, consulting, recruitment, printing and security – Palkanlaskennan kokonaisvaltainen ulkoistaminen",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905599-2026"
+    },
+    {
+      "buyer": "['Mazowiecki Szpital Bródnowski Spółka z ograniczoną odpowiedzialnością']",
+      "country": "POL",
+      "cpv": [
+        "73300000",
+        "73210000",
+        "73100000",
+        "80510000",
+        "72000000",
+        "73300000",
+        "73210000",
+        "73100000",
+        "80510000"
+      ],
+      "deadline": null,
+      "id": "905641-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Design and execution of research and development – Kompleksowa usługa CRO (Contract Research Organization) w niekomercyjnym badaniu klinicznym w ramach Projektu pod nazwą „Nowatorskie terapie genowe w leczeniu choroby Parkinsona oraz innych zaburzeń neurodegeneracyjnych”",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905641-2026"
+    },
+    {
+      "buyer": "['Órgano de Contratación de la Ciudad Autónoma de Ceuta']",
+      "country": "ESP",
+      "cpv": [
+        "72000000",
+        "72267000",
+        "72000000",
+        "72267000"
+      ],
+      "deadline": null,
+      "id": "905676-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – servicio de ampliacion, uñnificacion y mantenimiento de software SAGE 200 de contabilidad y facturacion de las empresas municipales de la Ciudad Autonoma de Ceuta",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905676-2026"
+    },
+    {
+      "buyer": "['Volucap GmbH']",
+      "country": "DEU",
+      "cpv": [
+        "72310000",
+        "72230000",
+        "72212900",
+        "72310000",
+        "72230000",
+        "72212900"
+      ],
+      "deadline": null,
+      "id": "905693-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – Data-processing services – Rahmenvertrag zur skalierbaren Bearbeitung und Optimierung volumetrischer 3D-/4D-Daten einschließlich Gaussian Splatting und KI-basierter Verfahren",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905693-2026"
+    },
+    {
+      "buyer": "['Agency for Financial Support of the Agriculture and Rural Development']",
+      "country": "MKD",
+      "cpv": [
+        "72262000",
+        "72000000"
+      ],
+      "deadline": "2027-01-19+01:00",
+      "id": "905791-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "North Macedonia – Software development services – Procurement of an Integrated Information System for Managing Procedures at the AFSARD (IISUP)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905791-2026"
+    },
+    {
+      "buyer": "['Instituto Municipal de las Artes Escénicas Gran Teatro de Córdoba']",
+      "country": "ESP",
+      "cpv": [
+        "72212110",
+        "72212110"
+      ],
+      "deadline": null,
+      "id": "905827-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Point of sale (POS) software development services – Contratación del servicio integral de gestión y emisión de la venta de localidades de los espectáculos programados en los teatros del IMAE y actividades conexas",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905827-2026"
+    },
+    {
+      "buyer": "['Centro de Cálculo de Álava, S.A. - Centro de Cálculo de Álava, S.A.']",
+      "country": "ESP",
+      "cpv": [
+        "72267000",
+        "72262000",
+        "72268000",
+        "72267000",
+        "72262000",
+        "72268000"
+      ],
+      "deadline": null,
+      "id": "905841-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Software maintenance and repair services – Mantenimiento integral y soporte técnico a usuarios de la plataforma de administración electrónica “EXPERTA” para las EELL de Álava",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905841-2026"
+    },
+    {
+      "buyer": "['Województwo Łódzkie']",
+      "country": "POL",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905867-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – IT services: consulting, software development, Internet and support – Świadczenie usług wsparcia technicznego środowiska IT",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905867-2026"
+    },
+    {
+      "buyer": "['Kasseler Verkehrs-Gesellschaft AG, das Vergabeverfahren wird durchgeführt von, Städtische Werke Netz + Service GmbH, Eisenacher Straße 12, 34123 Kassel']",
+      "country": "DEU",
+      "cpv": [
+        "64200000",
+        "64220000",
+        "64210000",
+        "64200000",
+        "64220000",
+        "64210000"
+      ],
+      "deadline": null,
+      "id": "905879-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – Telecommunications services – Erneuerung des betrieblichen Kommunikationssystems von Analogfunk auf DMR für die Kasseler Verkehrs-Gesellschaft AG (KVG)DMR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905879-2026"
+    },
+    {
+      "buyer": "['Centro de Cálculo de Álava, S.A. - Centro de Cálculo de Álava, S.A.']",
+      "country": "ESP",
+      "cpv": [
+        "72267000",
+        "72262000",
+        "72267000",
+        "72262000"
+      ],
+      "deadline": null,
+      "id": "905880-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Software maintenance and repair services – Mantenimiento integral y soporte técnico a usuarios de las aplicaciones SPAI SICAL y SPAI poblacion para las EELL de Álava",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905880-2026"
+    },
+    {
+      "buyer": "['ΥΠΟΥΡΓΕΙΟ ΨΗΦΙΑΚΗΣ ΔΙΑΚΥΒΕΡΝΗΣΗΣ']",
+      "country": "GRC",
+      "cpv": [
+        "72000000",
+        "72320000",
+        "72321000",
+        "72250000",
+        "72260000",
+        "72910000",
+        "51611100",
+        "30233140",
+        "48600000",
+        "80533100"
+      ],
+      "deadline": null,
+      "id": "905922-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Ανανέωση και Αναβάθμιση Παροχής Υπηρεσιών Ιδιωτικού Υπολογιστικού Νέφους Βάσεων Δεδομένων και Υποδομής Συνεχούς Λήψης Αντιγράφων Ασφαλείας Βάσεων Δεδομένων",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905922-2026"
+    },
+    {
+      "buyer": "['Provincie Noord-Holland']",
+      "country": "NLD",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "905923-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Netherlands – IT services: consulting, software development, Internet and support – PNH-Connectdiensten",
+      "url": "https://ted.europa.eu/en/notice/-/detail/905923-2026"
+    },
+    {
+      "buyer": "['Engagement Global gGmbH']",
+      "country": "DEU",
+      "cpv": [
+        "79952000",
+        "72000000",
+        "79822500",
+        "79952000",
+        "92370000",
+        "72200000",
+        "72400000",
+        "72413000",
+        "79823000",
+        "92110000"
+      ],
+      "deadline": null,
+      "id": "906000-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – Event services – Leistungen zur Unterstützung bei der Durchführung des Schulwettbewerbs zur Entwicklungspolitik und seiner Begleitmaßnahme - dem Song Contest \"Dein Song für EINE WELT!\" im Zeitraum vom 02. Januar 2027 bis zum 31. Dezember 2028",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906000-2026"
+    },
+    {
+      "buyer": "['POWIAT TARNOGÓRSKI']",
+      "country": "POL",
+      "cpv": [
+        "48000000",
+        "48900000",
+        "48440000",
+        "72263000",
+        "72253200",
+        "48820000",
+        "48000000",
+        "48000000",
+        "48900000",
+        "48440000"
+      ],
+      "deadline": null,
+      "id": "906008-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Software package and information systems – Zakup systemu finansowo - księgowego oraz kadrowo - płacowego na potrzeby Powiatu \"Tarnogórski do e-usług - rozwój i integracja e-usług w Powiecie Tarnogórskim\"",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906008-2026"
+    },
+    {
+      "buyer": "['ÖBB-Holding AG mit allen verbundenen Unternehmen']",
+      "country": "AUT",
+      "cpv": [
+        "48000000",
+        "48100000",
+        "48430000",
+        "48490000",
+        "72000000",
+        "72263000",
+        "72265000",
+        "72267000",
+        "72268000",
+        "48000000"
+      ],
+      "deadline": null,
+      "id": "906051-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Austria – Software package and information systems – mit ihr im Sinne des § 189a Z8 UGB verbundenen Gesellschaften, vertreten",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906051-2026"
+    },
+    {
+      "buyer": "['MIASTO STOŁECZNE WARSZAWA - STRAŻ MIEJSKA MIASTA STOŁECZNEGO WARSZAWY']",
+      "country": "POL",
+      "cpv": [
+        "48000000",
+        "72000000",
+        "48000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906054-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Software package and information systems – Zakup systemu ERP kadrowo-płacowo-ewidencyjnego",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906054-2026"
+    },
+    {
+      "buyer": "['Przedsiębiorstwo Gospodarki Komunalnej Termy Uniejów Sp. z o.o. w Uniejowie']",
+      "country": "POL",
+      "cpv": [
+        "39150000",
+        "39154000",
+        "32322000",
+        "38652100",
+        "32321200",
+        "72212100",
+        "72212520",
+        "92111250",
+        "79822500",
+        "45212310"
+      ],
+      "deadline": null,
+      "id": "906059-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Miscellaneous furniture and equipment – Ekspozycja multimedialna na zamku w Uniejowie",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906059-2026"
+    },
+    {
+      "buyer": "['Consejero Delegado de Ingeniería de Sistemas para la Defensa de España S.A., S.M.E. y M.P.']",
+      "country": "ESP",
+      "cpv": [
+        "72220000",
+        "72220000"
+      ],
+      "deadline": null,
+      "id": "906137-2026",
+      "matched_keywords": [
+        "OSINT"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Systems and technical consultancy services – Contratación del servicios de consultor para herramientas OSINT",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906137-2026"
+    },
+    {
+      "buyer": "['Zakład Gospodarki Komunalnej i Mieszkaniowej w Rajgrodzie']",
+      "country": "POL",
+      "cpv": [
+        "72800000",
+        "30200000",
+        "32420000",
+        "35100000",
+        "48000000",
+        "48820000",
+        "72000000",
+        "72263000",
+        "72315000",
+        "72150000"
+      ],
+      "deadline": null,
+      "id": "906174-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Computer audit and testing services – Cyberbezpieczne wodociągi w Gminie Rajgród",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906174-2026"
+    },
+    {
+      "buyer": "['Lietuvos Respublikos ryšių reguliavimo tarnyba']",
       "country": "LTU",
       "cpv": [
         "72262000",
         "72262000"
       ],
       "deadline": null,
-      "id": "904713-2026",
+      "id": "906179-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -1243,21 +1052,346 @@
         "keyword"
       ],
       "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Lithuania – Software development services – Mokinio gabumų atpažinimo sistema (Atviras konkursas)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904713-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Lithuania – Software development services – Ekspertų komandos RRT veiklos procesų skaitmeninimui ir skaitmeninių sprendimų vystymui paslaugos (AK)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906179-2026"
     },
     {
-      "buyer": "[\"Centre des technologies de l'information de l'Etat\"]",
-      "country": "LUX",
+      "buyer": "['Zespół Opieki Zdrowotnej w Oławie']",
+      "country": "POL",
       "cpv": [
         "72000000",
+        "48814000",
+        "72000000",
+        "48814000",
+        "48814000"
+      ],
+      "deadline": null,
+      "id": "906242-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – IT services: consulting, software development, Internet and support – Dostawa licencji oprogramowania i aktualizacji oprogramowania",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906242-2026"
+    },
+    {
+      "buyer": "['Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos']",
+      "country": "LTU",
+      "cpv": [
+        "50343000",
+        "34913000",
+        "50343000",
+        "34913000"
+      ],
+      "deadline": null,
+      "id": "906245-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Lithuania – Repair and maintenance services of video equipment – Vilniaus pasienio rinktinės Padvarionių pasienio užkardos vaizdo stebėjimo sistemos remonto paslaugų ir prekių pirkimas",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906245-2026"
+    },
+    {
+      "buyer": "['Helmholtz Zentrum München Deutsches Forschungszentrum für Gesundheit und Umwelt (GmbH)']",
+      "country": "DEU",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906271-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – HR-Core-System",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906271-2026"
+    },
+    {
+      "buyer": "['Medizinische Fakultät der Martin-Luther-Universität Halle-Wittenberg']",
+      "country": "DEU",
+      "cpv": [
+        "72000000",
+        "72200000",
+        "72210000",
+        "72260000",
+        "72212180",
+        "73000000",
+        "73200000",
+        "72400000",
+        "48000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906405-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Innovationspartnerschaft - Entwicklung, Erprobung und Implementierung des Care:ecoHUB",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906405-2026"
+    },
+    {
+      "buyer": "['Informationstechnikzentrum Bund (ITZBund)']",
+      "country": "DEU",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906467-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvertrag für Dienstleistungen im Bereich DOMEA",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906467-2026"
+    },
+    {
+      "buyer": "['Presidencia de la Autoridad Portuaria de Bilbao']",
+      "country": "ESP",
+      "cpv": [
+        "72212482",
+        "72212482"
+      ],
+      "deadline": null,
+      "id": "906479-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Business intelligence software development services – Asistencia técnica para el desarrollo y mantenimiento de cuadros de mando.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906479-2026"
+    },
+    {
+      "buyer": "['Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier vertreten durch die Leitung des Geschäftsbereiches Einkauf im BA-Service-Haus']",
+      "country": "DEU",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906496-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Java OpenJDK Support 2026",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906496-2026"
+    },
+    {
+      "buyer": "['VIB vzw']",
+      "country": "BEL",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906499-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Belgium – IT services: consulting, software development, Internet and support – Microsoft 365, SharePoint and Teams Consulting, Governance and Expertise Services",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906499-2026"
+    },
+    {
+      "buyer": "['Consejero Delegado de Ingeniería de Sistemas para la Defensa de España S.A., S.M.E. y M.P.']",
+      "country": "ESP",
+      "cpv": [
+        "79411000",
+        "79411000"
+      ],
+      "deadline": null,
+      "id": "906565-2026",
+      "matched_keywords": [
+        "integración de sistemas"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – General management consultancy services – Servicio de Asistencia Técnica Especializada para la Integración de Sistemas Energéticos y Smart Grid en el marco del Plan Nexigen: Plan de Electrificación de Muelles del Port de Barcelona",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906565-2026"
+    },
+    {
+      "buyer": "['AUTORITATEA PENTRU DIGITALIZAREA ROMANIEI']",
+      "country": "ROU",
+      "cpv": [
+        "72253200",
+        "72253200",
+        "72230000"
+      ],
+      "deadline": null,
+      "id": "906652-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – Systems support services – Servicii de asistență tehnică și mentenanță software pentru sistemul informatic Sistem de Interoperabilitate Tehnologică cu Statele Membre UE (SITUE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906652-2026"
+    },
+    {
+      "buyer": "['AUTORITATEA PENTRU DIGITALIZAREA ROMANIEI']",
+      "country": "ROU",
+      "cpv": [
+        "72250000",
+        "72250000",
+        "72230000"
+      ],
+      "deadline": null,
+      "id": "906709-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – System and support services – Servicii de suport, asistență tehnică și mentenanță preventivă, corectivă și evolutivă pentru Sistemul Electronic de Achiziții Publice (SEAP)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906709-2026"
+    },
+    {
+      "buyer": "['Dirección General de Gestión Económica, Contratación e Infraestructuras de la Conselleria de Sanidad']",
+      "country": "ESP",
+      "cpv": [
+        "72200000",
+        "72212180",
+        "72212900",
+        "72220000",
+        "72230000",
+        "72240000",
+        "72260000",
+        "72300000",
+        "72610000",
+        "72611000"
+      ],
+      "deadline": null,
+      "id": "906710-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Software programming and consultancy services – Servicios de Evolución Tecnológica, Funcional y Soporte del sistema de información de la Nómina de Instituciones Sanitarias (NÓMINA IISS) de la Conselleria de Sanidad.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906710-2026"
+    },
+    {
+      "buyer": "['Centro de Cálculo de Álava, S.A. - Centro de Cálculo de Álava, S.A.']",
+      "country": "ESP",
+      "cpv": [
+        "72267000",
+        "72262000",
+        "72267000",
+        "72262000"
+      ],
+      "deadline": null,
+      "id": "906713-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Software maintenance and repair services – Mantenimiento integral y soporte técnico a usuarios de la aplicación SPAI INGRESOS para las EELL de Álava",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906713-2026"
+    },
+    {
+      "buyer": "['Ministero della Difesa - Direzione Nazionale degli Armamenti - Direzione Informatica, Telematica e Tecnologie Avanzate (TELEDIFE)']",
+      "country": "ITA",
+      "cpv": [
+        "48000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906751-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "pin-buyer",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Italy – Software package and information systems – Avviso di Preinformazione per la preinformazione sul profilo del committente",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906751-2026"
+    },
+    {
+      "buyer": "['Comune di Pavia']",
+      "country": "ITA",
+      "cpv": [
         "72000000",
         "72000000",
         "72000000"
       ],
       "deadline": null,
-      "id": "904744-2026",
+      "id": "906755-2026",
       "matched_keywords": [
         "desarrollo de software",
         "desenvolvimento de software",
@@ -1270,11 +1404,481 @@
         "keyword"
       ],
       "notice_type": "cn-standard",
-      "publication_date": "2026-12-28+01:00",
-      "title": "Luxembourg – IT services: consulting, software development, Internet and support – Assistance pour le développement et la maintenance d’assistants MyGuichet.lu de l’Etat Luxembourgeois (3 lots)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/904744-2026"
+      "publication_date": "2026-12-29+01:00",
+      "title": "Italy – IT services: consulting, software development, Internet and support – APPALTO DEL SERVIZIO DI: GESTIONE, MANUTENZIONE ORDINARIA ED EVOLUTIVA IN MODALITÀ CLOUD SAAS DEI MODULI APPLICATIVI DELLA SUITE ACQUISITA A RIUSO SIMEL 2, DEI PORTALI AL CITTADINO E DEI SERVIZI DIGITALI CORRELATI.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906755-2026"
+    },
+    {
+      "buyer": "['Gemeente Breda']",
+      "country": "NLD",
+      "cpv": [
+        "72000000",
+        "48000000",
+        "72000000",
+        "48000000"
+      ],
+      "deadline": null,
+      "id": "906775-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Netherlands – IT services: consulting, software development, Internet and support – Aanbesteding Digitale BredaPas",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906775-2026"
+    },
+    {
+      "buyer": "['EkoGłog Sp. z.o.o.']",
+      "country": "POL",
+      "cpv": [
+        "30200000",
+        "30237200",
+        "72000000",
+        "30200000",
+        "30200000",
+        "30237200",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906834-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – Computer equipment and supplies – Dostawa wraz z uruchomieniem rozwiązań w zakresie IT i OT w ramach projektu Cyberbezpieczny Wodociąg realizowanego w ramach Inwestycji C3.1.1 „Cyberbezpieczeństwo – CyberPL”, finansowanego z Krajowego Planu Odbudowy i Zwiększania Odporności.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906834-2026"
+    },
+    {
+      "buyer": "['Parlamento Vasco - Parlamento Vasco']",
+      "country": "ESP",
+      "cpv": [
+        "66510000",
+        "09123000",
+        "09310000",
+        "32200000",
+        "32223000",
+        "32250000",
+        "32320000",
+        "32323500",
+        "32330000",
+        "32500000"
+      ],
+      "deadline": null,
+      "id": "906852-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "pin-only",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Insurance services – Plan anual de contratación del Parlamento Vasco 2027",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906852-2026"
+    },
+    {
+      "buyer": "['Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya']",
+      "country": "ESP",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "906945-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – Oficina para la preparación de servicios, contrato específico del SDA para la adhesión de proveedores para la contratación de los servicios de definición, gestión, construcción, mantenimiento y operación, y el apoyo a las soluciones TIC (Exp. CTTI-2025-96), correspondiente a la categoria E (soporte a los procesos de gest",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906945-2026"
+    },
+    {
+      "buyer": "['ACADEMIA DE STUDII ECONOMICE BUCURESTI']",
+      "country": "ROU",
+      "cpv": [
+        "72212900",
+        "72212900"
+      ],
+      "deadline": null,
+      "id": "906972-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – Miscellaneous software development services and computer systems – SERVICII DE DEZVOLTARE SOFTWARE PENTRU CONTINUAREA REPROIECTĂRII SISTEMULUI INFORMATIC SIMUR – FAZELE 4 ȘI 5",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906972-2026"
+    },
+    {
+      "buyer": "['HALMED']",
+      "country": "HRV",
+      "cpv": [
+        "72212224",
+        "72212224"
+      ],
+      "deadline": null,
+      "id": "906975-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Croatia – Web page editing software development services – Izrada nove web stranice HALMED-a",
+      "url": "https://ted.europa.eu/en/notice/-/detail/906975-2026"
+    },
+    {
+      "buyer": "[\"Ens d'Abastament d'Aigua Ter-Llobregat (ATL)\"]",
+      "country": "ESP",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907015-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – Servicios de mantenimiento, soporte y licencia plataforma ITSM EasyVista",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907015-2026"
+    },
+    {
+      "buyer": "['Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos']",
+      "country": "LTU",
+      "cpv": [
+        "55120000",
+        "55120000"
+      ],
+      "deadline": null,
+      "id": "907037-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Lithuania – Hotel meeting and conference services – Apgyvendinimas su pusryčiais ir konferencijų salių nuoma",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907037-2026"
+    },
+    {
+      "buyer": "['Steiermärkische Krankenanstaltengesellschaft m.b.H.']",
+      "country": "AUT",
+      "cpv": [
+        "72000000",
+        "72227000",
+        "72220000",
+        "72222000",
+        "72230000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907056-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Austria – IT services: consulting, software development, Internet and support – KIS-Modernisierungsstrategie: IT-Beratungs- und Entwicklungsleistungen",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907056-2026"
+    },
+    {
+      "buyer": "['WienIT GmbH']",
+      "country": "AUT",
+      "cpv": [
+        "72000000",
+        "48000000",
+        "72000000",
+        "48000000"
+      ],
+      "deadline": null,
+      "id": "907095-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "pin-cfc-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Austria – IT services: consulting, software development, Internet and support – Markterkundung für eine Softwarelösung zur Routenplanung",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907095-2026"
+    },
+    {
+      "buyer": "['Telge Inköp AB']",
+      "country": "SWE",
+      "cpv": [
+        "72000000",
+        "72000000",
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907108-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Sweden – IT services: consulting, software development, Internet and support – TI 2026-0059 IT-system för fordonsadministration",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907108-2026"
+    },
+    {
+      "buyer": "['Oberfinanzdirektion Baden-Württemberg - LZfD']",
+      "country": "DEU",
+      "cpv": [
+        "72000000",
+        "72260000",
+        "72000000",
+        "72260000"
+      ],
+      "deadline": null,
+      "id": "907133-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Dienstleistungen - Verfahren der Prüfungsdienste",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907133-2026"
+    },
+    {
+      "buyer": "['Municipio de Bragança']",
+      "country": "PRT",
+      "cpv": [
+        "09100000",
+        "09100000"
+      ],
+      "deadline": null,
+      "id": "907134-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Portugal – Fuels – Aquisição de Aquisição de Combustível Rodoviário",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907134-2026"
+    },
+    {
+      "buyer": "['Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya']",
+      "country": "ESP",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907156-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – IT services: consulting, software development, Internet and support – Servicio de apoyo a la gestión operativa de las herramientas transversales, contrato específico del SDA para la adhesión de proveedores para la contratación de los servicios de definición, gestión, construcción, mantenimiento y operación, y el apoyo a las soluciones TIC (Exp. CTTI-2025-96), correspondiente a la categoria",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907156-2026"
+    },
+    {
+      "buyer": "['Bundesministerium für Arbeit und Soziales']",
+      "country": "DEU",
+      "cpv": [
+        "72260000",
+        "72000000",
+        "48100000",
+        "48000000",
+        "72260000",
+        "48000000",
+        "48100000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907171-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Germany – Software-related services – Beschaffung eines Vorgangsbearbeitungssystems",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907171-2026"
+    },
+    {
+      "buyer": "['Komenda Główna Policji']",
+      "country": "POL",
+      "cpv": [
+        "72000000",
+        "72000000"
+      ],
+      "deadline": null,
+      "id": "907177-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "softwareontwikkeling",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Poland – IT services: consulting, software development, Internet and support – Zakup usługi wsparcia technicznego systemu Imagicle Stone Fax",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907177-2026"
+    },
+    {
+      "buyer": "['Ministerstvo dopravy Slovenskej republiky']",
+      "country": "SVK",
+      "cpv": [
+        "72212730",
+        "48820000",
+        "30233000",
+        "30210000",
+        "30237360",
+        "48000000",
+        "48730000",
+        "72222300",
+        "72260000",
+        "72212730"
+      ],
+      "deadline": null,
+      "id": "907210-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Slovakia – Security software development services – Zvýšenie úrovne kybernetickej a informačnej bezpečnosti pre Ministerstvo dopravy SR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907210-2026"
+    },
+    {
+      "buyer": "['Ministerul Muncii, Familiei, Tineretului si Solidarității Sociale']",
+      "country": "ROU",
+      "cpv": [
+        "72212900",
+        "72212900"
+      ],
+      "deadline": null,
+      "id": "907240-2026",
+      "matched_keywords": [
+        "desarrollo de software",
+        "desenvolvimento de software",
+        "développement de logiciels",
+        "software development",
+        "szoftverfejlesztés"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "cn-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Romania – Miscellaneous software development services and computer systems – Servicii de dezvoltare sistem electronic IT în cadrul proiectului „Promovarea, monitorizarea și evaluarea evoluției economiei sociale și a antreprenoriatului social în România”, cod MySMIS 337466",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907240-2026"
+    },
+    {
+      "buyer": "['Centro de Cálculo de Álava, S.A. - Centro de Cálculo de Álava, S.A.']",
+      "country": "ESP",
+      "cpv": [
+        "72267000",
+        "72262000",
+        "72268000",
+        "72267000",
+        "72262000",
+        "72268000"
+      ],
+      "deadline": null,
+      "id": "907254-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "can-standard",
+      "publication_date": "2026-12-29+01:00",
+      "title": "Spain – Software maintenance and repair services – Mantenimiento integral y soporte técnico a usuarios de la aplicación SPAI VULCANO para las EELL de Álava",
+      "url": "https://ted.europa.eu/en/notice/-/detail/907254-2026"
     }
   ],
-  "run_date": "2026-12-28",
-  "total_candidates_this_run": 344
+  "run_date": "2026-12-29",
+  "total_candidates_this_run": 263
 }
